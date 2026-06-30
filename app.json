@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Spiritual Homeo Patient",
+    "slug": "sph-patient-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/App icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/Noti icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "androidStatusBar": {
+      "backgroundColor": "#00000000",
+      "barStyle": "dark-content",
+      "translucent": true
+    },
+    "notification": {
+      "icon": "./assets/Noti icon.png",
+      "color": "#258ec8"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.spiritualhomeo.patient",
+      "googleServicesFile": "./GoogleService-Info.plist"
+    },
+    "android": {
+      "package": "com.spiritualhomeopatientstaff",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/App icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      "expo-notifications",
+      "expo-sharing"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a19bb610-6e64-421b-b336-9524018dbe83"
+      }
+    }
+  }
+}
